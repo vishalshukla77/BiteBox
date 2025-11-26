@@ -1,4 +1,4 @@
-# 🍽️ Welcome to **The Gupta's** Food Delivery App!
+# 🍽️ Welcome to  Food Delivery App!
 
 Experience seamless food delivery, bringing delicious meals right to your doorstep! Whether you're craving a quick bite or planning a feast, we've got you covered.
 
